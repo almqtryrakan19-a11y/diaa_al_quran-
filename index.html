@@ -27,157 +27,68 @@
 }
 
 * { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--text); font-family: 'Cairo', sans-serif; padding-bottom: 85px; }
 
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--text);
-  font-family: 'Cairo', sans-serif;
-  padding-bottom: 85px;
-}
-
-header {
-  background: var(--green);
-  color: white;
-  padding: 22px 20px 35px;
-  border-radius: 0 0 28px 28px;
-}
-
+header { background: var(--green); color: white; padding: 22px 20px 35px; border-radius: 0 0 28px 28px; }
 .top { display: flex; align-items: center; justify-content: space-between; }
 .logo { display: flex; align-items: center; gap: 10px; }
-.logo-icon {
-  width: 45px; height: 45px; border: 1px solid var(--gold);
-  border-radius: 15px; display: grid; place-items: center; font-size: 25px;
-}
+.logo-icon { width: 45px; height: 45px; border: 1px solid var(--gold); border-radius: 15px; display: grid; place-items: center; font-size: 25px; }
 .logo h2 { margin: 0; font-size: 19px; }
 .logo small { color: #d9c99f; }
-
-.header-button {
-  border: 1px solid #ffffff40; background: #ffffff12; color: white;
-  padding: 9px 13px; border-radius: 12px; font-size: 18px;
-}
-
+.header-button { border: 1px solid #ffffff40; background: #ffffff12; color: white; padding: 9px 13px; border-radius: 12px; font-size: 18px; }
 .welcome { margin-top: 28px; }
 .welcome p { color: #d5e5dc; font-size: 14px; }
 .welcome h1 { font-size: 25px; margin: 7px 0; }
 
-.hero {
-  margin: -12px 17px 22px;
-  background: linear-gradient(135deg,#17634d,#073d32);
-  color: white; border-radius: 20px; padding: 22px;
-  box-shadow: 0 8px 22px #073d3220; position: relative; overflow: hidden;
-}
-.hero:after {
-  content: "۞"; position: absolute; left: 12px; top: -25px;
-  font-size: 125px; color: #ffffff12;
-}
+.hero { margin: -12px 17px 22px; background: linear-gradient(135deg,#17634d,#073d32); color: white; border-radius: 20px; padding: 22px; box-shadow: 0 8px 22px #073d3220; position: relative; overflow: hidden; }
+.hero:after { content: "۞"; position: absolute; left: 12px; top: -25px; font-size: 125px; color: #ffffff12; }
 .hero small { color: #e2c987; }
 .hero h2 { font-family: 'Amiri',serif; font-size: 27px; margin: 12px 0; }
 .hero p { color: #d9e9df; font-size: 13px; }
-
-.main-button {
-  border: 0; background: var(--gold); color: #173b2c;
-  border-radius: 12px; padding: 11px 19px;
-  font-family: inherit; font-weight: bold; margin-top: 9px; cursor: pointer;
-}
+.main-button { border: 0; background: var(--gold); color: #173b2c; border-radius: 12px; padding: 11px 19px; font-family: inherit; font-weight: bold; margin-top: 9px; cursor: pointer; }
 
 .section { padding: 0 18px; margin: 25px 0; }
-.section-title {
-  display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;
-}
+.section-title { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
 .section-title h3 { font-size: 17px; margin: 0; }
 .section-title span { color: var(--green2); font-size: 12px; }
 
 .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 9px; }
-.stat {
-  background: white; border-radius: 15px; text-align: center;
-  padding: 14px 5px; box-shadow: 0 3px 12px #00000006;
-}
+.stat { background: white; border-radius: 15px; text-align: center; padding: 14px 5px; box-shadow: 0 3px 12px #00000006; }
 .stat b { display: block; color: var(--green); font-size: 21px; }
 .stat small { color: var(--muted); font-size: 11px; }
 
-.search {
-  display: flex; background: white; border: 1px solid #e6e7dc;
-  border-radius: 13px; padding: 12px; gap: 9px;
-}
-.search input {
-  width: 100%; border: none; outline: none;
-  font-family: inherit; font-size: 14px; background: transparent;
-}
+.search { display: flex; background: white; border: 1px solid #e6e7dc; border-radius: 13px; padding: 12px; gap: 9px; }
+.search input { width: 100%; border: none; outline: none; font-family: inherit; font-size: 14px; background: transparent; }
 
 .surah-list { display: grid; gap: 10px; }
-.surah {
-  background: white; border-radius: 15px; padding: 13px;
-  display: flex; align-items: center; gap: 13px;
-  cursor: pointer; border: 1px solid #eeeade;
-}
-.number {
-  width: 39px; height: 39px; background: #edf3eb; color: var(--green);
-  border-radius: 12px; display: grid; place-items: center; font-weight: bold;
-}
+.surah { background: white; border-radius: 15px; padding: 13px; display: flex; align-items: center; gap: 13px; cursor: pointer; border: 1px solid #eeeade; }
+.number { width: 39px; height: 39px; background: #edf3eb; color: var(--green); border-radius: 12px; display: grid; place-items: center; font-weight: bold; }
 .surah-info { flex: 1; }
 .surah-info b { display: block; font-size: 15px; }
 .surah-info small { color: var(--muted); font-size: 11px; }
 .surah-name { color: var(--green2); font-family: 'Amiri',serif; font-size: 19px; }
 
 .quick { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; }
-.quick-card {
-  background: white; padding: 17px; border-radius: 16px;
-  border: 1px solid #eeeade; text-align: center;
-}
+.quick-card { background: white; padding: 17px; border-radius: 16px; border: 1px solid #eeeade; text-align: center; }
 .quick-card div { font-size: 27px; margin-bottom: 7px; }
 .quick-card b { font-size: 14px; }
 .quick-card small { display: block; color: var(--muted); font-size: 11px; margin-top: 4px; }
 
-footer {
-  position: fixed; bottom: 0; right: 0; left: 0;
-  background: white; border-top: 1px solid #eae9df;
-  display: flex; justify-content: space-around;
-  padding: 10px 4px 13px; z-index: 10;
-}
-.nav-item {
-  border: none; background: none; color: #929c94;
-  font-family: inherit; font-size: 11px; cursor: pointer;
-}
+footer { position: fixed; bottom: 0; right: 0; left: 0; background: white; border-top: 1px solid #eae9df; display: flex; justify-content: space-around; padding: 10px 4px 13px; z-index: 10; }
+.nav-item { border: none; background: none; color: #929c94; font-family: inherit; font-size: 11px; cursor: pointer; }
 .nav-item span { display: block; font-size: 21px; margin-bottom: 3px; }
 .nav-item.active { color: var(--green); }
 
 .empty { text-align: center; padding: 20px; color: var(--muted); }
 
-/* شاشة القراءة */
-#reader {
-  position: fixed; inset: 0; background: var(--cream); z-index: 100;
-  display: none; flex-direction: column;
-}
-.reader-header {
-  background: var(--green); color: white; padding: 15px 18px;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.reader-header button {
-  background: #ffffff20; color: white; border: none;
-  padding: 8px 14px; border-radius: 10px; font-family: inherit; cursor: pointer;
-}
-.reader-body {
-  flex: 1; overflow-y: auto; padding: 20px; line-height: 2.4;
-  font-family: 'Hafs_20', 'Amiri', serif; font-size: 26px;
-  text-align: center; color: var(--text);
-}
+#reader { position: fixed; inset: 0; background: var(--cream); z-index: 100; display: none; flex-direction: column; }
+.reader-header { background: var(--green); color: white; padding: 15px 18px; display: flex; align-items: center; justify-content: space-between; }
+.reader-header button { background: #ffffff20; color: white; border: none; padding: 8px 14px; border-radius: 10px; font-family: inherit; cursor: pointer; }
+.reader-body { flex: 1; overflow-y: auto; padding: 20px; line-height: 2.4; font-family: 'Hafs_20', 'Amiri', serif; font-size: 26px; text-align: center; color: var(--text); }
 .ayah { display: inline; margin-left: 4px; }
-.ayah-num {
-  display: inline-grid; place-items: center;
-  width: 28px; height: 28px; margin: 0 4px;
-  font-family: 'Cairo', sans-serif; font-size: 12px;
-  color: var(--green); background: #e7efe9;
-  border-radius: 50%; vertical-align: middle;
-}
-.reader-footer {
-  padding: 12px; background: white; border-top: 1px solid #eae9df;
-  display: flex; justify-content: space-between; gap: 10px;
-}
-.reader-footer button {
-  flex: 1; padding: 10px; border: 1px solid #ddd; background: var(--cream);
-  border-radius: 10px; font-family: inherit; cursor: pointer; font-weight: bold; color: var(--green);
-}
+.ayah-num { display: inline-grid; place-items: center; width: 28px; height: 28px; margin: 0 4px; font-family: 'Cairo', sans-serif; font-size: 12px; color: var(--green); background: #e7efe9; border-radius: 50%; vertical-align: middle; }
+.reader-footer { padding: 12px; background: white; border-top: 1px solid #eae9df; display: flex; justify-content: space-between; gap: 10px; }
+.reader-footer button { flex: 1; padding: 10px; border: 1px solid #ddd; background: var(--cream); border-radius: 10px; font-family: inherit; cursor: pointer; font-weight: bold; color: var(--green); }
 
 button { cursor: pointer; }
 @media(min-width:700px) { body { max-width: 700px; margin: auto; } }
@@ -197,7 +108,6 @@ button { cursor: pointer; }
     </div>
     <button class="header-button" onclick="alert('الإعدادات قريباً')">⚙</button>
   </div>
-
   <div class="welcome">
     <p>السلام عليكم ورحمة الله وبركاته 🌙</p>
     <h1>أهلاً بك في ضياء القرآن</h1>
@@ -213,10 +123,7 @@ button { cursor: pointer; }
 </div>
 
 <section class="section">
-  <div class="section-title">
-    <h3>📊 إحصائياتك</h3>
-    <span>رحلتك الإيمانية</span>
-  </div>
+  <div class="section-title"><h3>📊 إحصائياتك</h3><span>رحلتك الإيمانية</span></div>
   <div class="stats">
     <div class="stat"><b>114</b><small>عدد السور</small></div>
     <div class="stat"><b>30</b><small>عدد الأجزاء</small></div>
@@ -233,39 +140,27 @@ button { cursor: pointer; }
 </section>
 
 <section class="section" id="surahs">
-  <div class="section-title">
-    <h3>📖 سور القرآن الكريم</h3>
-    <span>قائمة السور</span>
-  </div>
+  <div class="section-title"><h3>📖 سور القرآن الكريم</h3><span>قائمة السور</span></div>
   <div class="surah-list" id="surahList"></div>
 </section>
 
 <section class="section">
   <div class="section-title"><h3>✨ خدمات التطبيق</h3></div>
   <div class="quick">
-    <div class="quick-card" onclick="comingSoon()">
-      <div>🎧</div><b>استمع للقرآن</b><small>تلاوات بأصوات القراء</small>
-    </div>
-    <div class="quick-card" onclick="comingSoon()">
-      <div>📚</div><b>التفسير</b><small>تدبر معاني الآيات</small>
-    </div>
-    <div class="quick-card" onclick="comingSoon()">
-      <div>🌙</div><b>الأذكار</b><small>أذكار الصباح والمساء</small>
-    </div>
-    <div class="quick-card" onclick="comingSoon()">
-      <div>⭐</div><b>المفضلة</b><small>سورك المحفوظة</small>
-    </div>
+    <div class="quick-card" onclick="comingSoon()"><div>🎧</div><b>استمع للقرآن</b><small>تلاوات بأصوات القراء</small></div>
+    <div class="quick-card" onclick="comingSoon()"><div>📚</div><b>التفسير</b><small>تدبر معاني الآيات</small></div>
+    <div class="quick-card" onclick="comingSoon()"><div>🌙</div><b>الأذكار</b><small>أذكار الصباح والمساء</small></div>
+    <div class="quick-card" onclick="comingSoon()"><div>⭐</div><b>المفضلة</b><small>سورك المحفوظة</small></div>
   </div>
 </section>
 
-<!-- شاشة القراءة -->
 <div id="reader">
   <div class="reader-header">
     <button onclick="closeReader()">✕ رجوع</button>
     <b id="readerTitle">الفاتحة</b>
     <span></span>
   </div>
-  <div class="reader-body" id="readerBody">جاري تحميل النص العثماني...</div>
+  <div class="reader-body" id="readerBody">جاري التحميل...</div>
   <div class="reader-footer">
     <button onclick="changeSurah(-1)">السورة السابقة</button>
     <button onclick="changeSurah(1)">السورة التالية</button>
@@ -317,36 +212,41 @@ const quranBySurah = {};
 let currentSurah = 1;
 let readSurahs = JSON.parse(localStorage.getItem("readSurahs") || "[]");
 
-// جلب النص الكامل بالرسم العثماني تلقائياً
-async function loadQuranFull() {
+// جلب سورة واحدة فقط عند الحاجة (سريع جداً حتى على 3G)
+async function fetchSurah(num) {
+  if (quranBySurah[num]) return quranBySurah[num];
+
+  // المصدر الأول: AlQuran Cloud (سورة واحدة فقط)
   try {
-    const res = await fetch("https://api.alquran.cloud/v1/quran/quran-uthmani");
+    const res = await fetch(`https://api.alquran.cloud/v1/surah/${num}/quran-uthmani`);
     const json = await res.json();
-    if (json && json.data && json.data.surahs) {
-      json.data.surahs.forEach(s => {
-        quranBySurah[s.number] = s.ayahs.map(a => ({
-          ayah: a.numberInSurah,
-          text: a.text
-        }));
-      });
-      return;
+    if (json && json.data && json.data.ayahs) {
+      quranBySurah[num] = json.data.ayahs.map(a => ({
+        ayah: a.numberInSurah,
+        text: a.text
+      }));
+      return quranBySurah[num];
     }
   } catch (e) {
-    console.warn("المصدر الأول فشل، جاري تجربة المصدر الاحتياطي...", e);
+    console.warn("المصدر الأول تعذر:", e);
   }
 
+  // المصدر الاحتياطي: jsDelivr (ملف السورة فقط)
   try {
-    const res2 = await fetch("https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/ara-quranuthmani.json");
+    const res2 = await fetch(`https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/ara-quranuthmani/${num}.json`);
     const json2 = await res2.json();
-    if (json2 && json2.quran) {
-      json2.quran.forEach(item => {
-        if (!quranBySurah[item.chapter]) quranBySurah[item.chapter] = [];
-        quranBySurah[item.chapter].push({ ayah: item.verse, text: item.text });
-      });
+    if (json2 && json2.chapter && Array.isArray(json2.chapter)) {
+      quranBySurah[num] = json2.chapter.map(a => ({
+        ayah: a.verse,
+        text: a.text
+      }));
+      return quranBySurah[num];
     }
   } catch (e) {
-    console.error("فشل جلب النص القرآني:", e);
+    console.error("فشل جلب السورة:", e);
   }
+
+  return null;
 }
 
 function showSurahs(data) {
@@ -377,13 +277,12 @@ function filterSurahs() {
   showSurahs(surahs.filter(s => s[0].includes(value)));
 }
 
-function openSurah(num) {
+async function openSurah(num) {
   if (num < 1 || num > 114) return;
   currentSurah = num;
   const meta = surahs[num - 1];
   document.getElementById("readerTitle").textContent = `سورة ${meta[0]}`;
   const body = document.getElementById("readerBody");
-  body.innerHTML = "جاري التحميل...";
   document.getElementById("reader").style.display = "flex";
 
   if (!readSurahs.includes(num)) {
@@ -392,40 +291,41 @@ function openSurah(num) {
     document.getElementById("readCount").textContent = readSurahs.length;
   }
 
-  const verses = quranBySurah[num];
+  // إذا كانت السورة محملة مسبقاً تظهر فوراً
+  if (quranBySurah[num]) {
+    renderSurah(num);
+    return;
+  }
+
+  body.innerHTML = `<div class="empty">جاري تحميل سورة ${meta[0]}...</div>`;
+  const verses = await fetchSurah(num);
+
+  // تجاهل إذا انتقل المستخدم لسورة أخرى أثناء التحميل
+  if (currentSurah !== num) return;
+
   if (verses && verses.length) {
-    verses.sort((a,b) => a.ayah - b.ayah);
-    body.innerHTML = verses.map(v =>
-      `<span class="ayah">${v.text} <span class="ayah-num">${v.ayah}</span></span> `
-    ).join("");
-    body.scrollTop = 0;
+    renderSurah(num);
   } else {
-    body.innerHTML = `<div class="empty">جاري تحميل بيانات السورة، يرجى المحاولة بعد ثوانٍ...</div>`;
+    body.innerHTML = `<div class="empty">تعذر التحميل حالياً، تحقق من الإنترنت وأعد المحاولة.</div>`;
   }
 }
 
-function closeReader() {
-  document.getElementById("reader").style.display = "none";
+function renderSurah(num) {
+  const verses = quranBySurah[num];
+  const body = document.getElementById("readerBody");
+  if (!verses) return;
+  verses.sort((a,b) => a.ayah - b.ayah);
+  body.innerHTML = verses.map(v =>
+    `<span class="ayah">${v.text} <span class="ayah-num">${v.ayah}</span></span> `
+  ).join("");
+  body.scrollTop = 0;
 }
 
-function changeSurah(dir) {
-  openSurah(currentSurah + dir);
-}
-
-function comingSoon() {
-  alert("هذه الميزة قيد التطوير وستتوفر قريباً بإذن الله 🌙");
-}
-
-function goHome(button) {
-  setActive(button);
-  window.scrollTo({top:0,behavior:"smooth"});
-}
-
-function goSurahs(button) {
-  setActive(button);
-  document.getElementById("surahs").scrollIntoView({behavior:"smooth"});
-}
-
+function closeReader() { document.getElementById("reader").style.display = "none"; }
+function changeSurah(dir) { openSurah(currentSurah + dir); }
+function comingSoon() { alert("هذه الميزة قيد التطوير وستتوفر قريباً بإذن الله 🌙"); }
+function goHome(button) { setActive(button); window.scrollTo({top:0,behavior:"smooth"}); }
+function goSurahs(button) { setActive(button); document.getElementById("surahs").scrollIntoView({behavior:"smooth"}); }
 function setActive(button) {
   document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
   button.classList.add("active");
@@ -433,7 +333,6 @@ function setActive(button) {
 
 document.getElementById("readCount").textContent = readSurahs.length;
 showSurahs(surahs);
-loadQuranFull();
 </script>
 
 </body>
